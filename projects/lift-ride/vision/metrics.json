@@ -1,0 +1,45 @@
+{
+  "weights_sha256": "d3fc7407b99b1b8740741fd2e67fca8e97b921680bc5512562f1e28f825646c2",
+  "parameters": 232010,
+  "split": "synthetic validation",
+  "seed_first": 10000,
+  "seed_last": 10511,
+  "images": 512,
+  "ground_truth_boxes": 1280,
+  "score_min": 0.5,
+  "iou_min": 0.5,
+  "tp": 1271,
+  "fp": 0,
+  "fn": 9,
+  "per_class": {
+    "up": {
+      "tp": 262,
+      "fp": 0,
+      "fn": 0
+    },
+    "down": {
+      "tp": 258,
+      "fp": 0,
+      "fn": 2
+    },
+    "1": {
+      "tp": 256,
+      "fp": 0,
+      "fn": 1
+    },
+    "2": {
+      "tp": 251,
+      "fp": 0,
+      "fn": 4
+    },
+    "3": {
+      "tp": 244,
+      "fp": 0,
+      "fn": 2
+    }
+  },
+  "precision": 1.0,
+  "recall": 0.992969,
+  "matched_center_mean_px": 0.3624,
+  "matched_center_p95_px": 0.8013
+}

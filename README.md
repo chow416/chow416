@@ -27,3 +27,18 @@
 留意回放里橙色的那一段。扫地机绕障时已经越过了第二条清扫带，却又回到第一条，把剩下的路扫完，才在右边掉头。
 
 <sub>单次闭环仿真 · 43.23 秒 · 行驶 16.15 米 · [查看完整轨迹](assets/sweep-nav2.png) · [项目源码](https://github.com/chow416/chow416-sweep-nav2)</sub>
+
+---
+
+商清机器人要从 1 楼去 3 楼。机械臂按完上行键，电梯门也开了，底盘这时就能往里走了吗？
+
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="projects/lift-ride/assets/ride.png">
+  <img src="projects/lift-ride/assets/ride.gif" alt="Lift Ride 自主乘梯仿真。商清机器人呼梯、收臂、进轿厢，按下 3 楼后等到站开门再驶出。右侧同步显示机械臂侧视图。" width="100%">
+</picture>
+
+**Lift Ride** 是我对实习时自主乘梯项目的一次独立复现。仿真里，我用自己训练的轻量 YOLO 网格检测器找按键，再用 MoveIt 2 规划机械臂的自由段、接近段、按压段和回退段。
+
+留意右边的杆尖。第 8.1 秒，上行键已经亮了，底盘还停在原地。机械臂沿原路退回、折好，门完全打开后，底盘才倒出一点，转向门口。
+
+<sub>单次仿真回放 · 56.82 秒 · 底盘行驶 8.63 米 · [按键识别](https://github.com/chow416/chow416/tree/main/projects/lift-ride/vision) · [项目源码](https://github.com/chow416/chow416/tree/main/projects/lift-ride)</sub>

@@ -1,0 +1,8 @@
+<?xml version="1.0"?>
+<robot name="lift_arm">
+  <group name="arm"><chain base_link="base" tip_link="tip"/></group>
+  <virtual_joint name="anchor" type="fixed" parent_frame="world" child_link="base"/>
+  <disable_collisions link1="upper" link2="fore" reason="Adjacent"/>
+  <disable_collisions link1="fore" link2="tool" reason="Adjacent"/>
+  <disable_collisions link1="tool" link2="probe" reason="Adjacent"/>
+</robot>

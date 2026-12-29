@@ -1,0 +1,47 @@
+Panels:
+  - Class: rviz_common/Displays
+    Name: Displays
+Visualization Manager:
+  Class: ""
+  Enabled: true
+  Name: root
+  Global Options:
+    Background Color: 15; 24; 36
+    Fixed Frame: lift_map
+    Frame Rate: 30
+  Displays:
+    - Class: rviz_default_plugins/MarkerArray
+      Name: Lift ride
+      Enabled: true
+      Topic:
+        Value: /lift_demo/markers
+        Reliability Policy: Reliable
+        Durability Policy: Transient Local
+        History Policy: Keep Last
+        Depth: 1
+      Value: true
+  Tools:
+    - Class: rviz_default_plugins/Interact
+    - Class: rviz_default_plugins/MoveCamera
+    - Class: rviz_default_plugins/FocusCamera
+  Views:
+    Current:
+      Class: rviz_default_plugins/Orbit
+      Name: Lift cutaway
+      Distance: 7.6
+      Focal Point:
+        X: 0
+        Y: -0.22
+        Z: 0.58
+      Near Clip Distance: 0.01
+      Pitch: 0.90
+      Yaw: 4.32
+      Target Frame: <Fixed Frame>
+      Value: Orbit (rviz)
+    Saved: ~
+  Value: true
+Window Geometry:
+  Width: 1280
+  Height: 850
+  Hide Left Dock: true
+  Hide Right Dock: true
